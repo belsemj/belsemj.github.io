@@ -131,7 +131,7 @@
   .proj-meta .yr{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
   .proj-meta .lnk{font-size:13.5px;font-weight:500;border-bottom:1px solid var(--text);padding-bottom:1px}
   .proj-meta .lnk:hover{color:var(--accent);border-color:var(--accent)}
-  @media(max-width:620px){.proj{grid-template-columns:1fr;gap:12px}.proj-meta{flex-direction:row;align-items:baseline;gap:18px;text-align:left}}
+  @media(max-width:620px){.proj{grid-template-columns:1fr;gap:12px}.proj-meta{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:8px 18px;text-align:left}}
 
   /* experience */
   .tl{display:grid;gap:0}
@@ -222,7 +222,7 @@
   <div class="wrap">
     <div class="shead reveal"><span class="snum">01</span><h2>À propos</h2></div>
     <div class="stats reveal" id="stats" style="margin-bottom:46px">
-      <div class="stat"><div class="n" data-to="20">0</div><div class="l">Projets</div></div>
+      <div class="stat"><div class="n" data-to="21">0</div><div class="l">Projets</div></div>
       <div class="stat"><div class="n" data-to="6">0</div><div class="l">Domaines techniques</div></div>
       <div class="stat"><div class="n" data-to="30" data-suffix="+">0</div><div class="l">Technologies</div></div>
       <div class="stat"><div class="n" data-to="4">0</div><div class="l">Langues</div></div>
@@ -322,6 +322,11 @@
       </article>
 
       <article class="proj reveal" data-cat="ia">
+        <div><h3>Analyse de sentiment de tweets</h3><p>Classification de 14&nbsp;640 tweets adressés à des compagnies aériennes en négatif, neutre ou positif. Huit modèles comparés, du TF-IDF aux réseaux LSTM, CNN et BiLSTM (Keras et PyTorch) : DistilBERT affiné arrive en tête, avec 81,5&nbsp;% d'exactitude et un F1 macro de 0,777.</p><div class="techs">DistilBERT · Hugging Face · PyTorch · TensorFlow / Keras · Streamlit</div></div>
+        <div class="proj-meta"><span class="yr">2026</span><a class="lnk" href="https://airline-sentiment-app-2rsyh9e2lsjrw9y86czlkj.streamlit.app" target="_blank" rel="noopener">Démo en ligne</a><a class="lnk" href="docs/Presentation_Sentiment_Tweets.html" target="_blank" rel="noopener">Présentation</a><a class="lnk" href="docs/Rapport_Sentiment.pdf" target="_blank" rel="noopener">Rapport</a><a class="lnk" href="https://huggingface.co/Belsemm/airline-sentiment-distilbert" target="_blank" rel="noopener">Modèle</a><a class="lnk" href="https://github.com/belsemj/airline-sentiment-analysis" target="_blank" rel="noopener">GitHub</a></div>
+      </article>
+
+      <article class="proj reveal" data-cat="ia">
         <div><h3>Prédiction de crises d'épilepsie (EEG)</h3><p>Pipeline complet sur le corpus TUSZ : prétraitement, features STFT, modèles CNN-LSTM et TCN pour la détection pré-ictale.</p><div class="techs">PyTorch · EEG · CNN-LSTM · TCN · STFT</div></div>
         <div class="proj-meta"><span class="yr">2026</span><a class="lnk" href="docs/Seizure_Prediction_Presentation.pptx" target="_blank" rel="noopener">Présentation</a><a class="lnk" href="https://github.com/belsemj/seizure-tusz" target="_blank" rel="noopener">GitHub</a></div>
       </article>
@@ -382,8 +387,8 @@
       </article>
 
       <article class="proj reveal" data-cat="dev">
-        <div><h3>School Maker Faire Tunisia 2026</h3><p>Conception et déploiement du site officiel de la première édition de l'événement, de la maquette à la mise en ligne.</p><div class="techs">web · front-end · déploiement</div></div>
-        <div class="proj-meta"><span class="yr">2026</span><a class="lnk" href="https://makerfaire-tunisia.com" target="_blank" rel="noopener">Voir le site</a><a class="lnk" href="https://github.com/belsemj/maker-faire-tunisia" target="_blank" rel="noopener">GitHub</a></div>
+        <div><h3>School Maker Faire Tunisia 2026</h3><p>Conception et déploiement de la version 1 du site officiel, de la maquette à la mise en ligne, pour la première édition de l'événement. Le site actuel présente la deuxième.</p><div class="techs">web · front-end · déploiement</div></div>
+        <div class="proj-meta"><span class="yr">2026</span><a class="lnk" href="https://makerfaire-tunisia.com" target="_blank" rel="noopener">Voir le site</a></div>
       </article>
 
       <article class="proj reveal" data-cat="dev">
@@ -392,8 +397,8 @@
       </article>
 
       <article class="proj reveal" data-cat="sec">
-        <div><h3>Détection d'intrusion sur réseaux IoT/IIoT</h3><p>Pipeline de détection d'intrusion sur le jeu de données Edge-IIoTset : classification du trafic (Random Forest, PySpark/MLlib), indexation Elasticsearch et tableaux de bord Kibana.</p><div class="techs">PySpark · MLlib · Random Forest · Elasticsearch · Kibana</div></div>
-        <div class="proj-meta"><span class="yr">2026</span><a class="lnk" href="https://github.com/belsemj/big-data-edgeiiotset" target="_blank" rel="noopener">GitHub</a></div>
+        <div><h3>Détection d'intrusions sur réseaux IoT/IIoT</h3><p>Chaîne complète sur le jeu de données Edge-IIoTset (157&nbsp;800 flux, 14 types d'attaques) : Scikit-learn et Spark MLlib, Elasticsearch, tableaux de bord Kibana et application en ligne. Le Random Forest final détecte 97,3&nbsp;% des attaques, après correction d'une fuite de données repérée dans le fichier.</p><div class="techs">Scikit-learn · PySpark / MLlib · Elasticsearch · Kibana · Docker · Streamlit</div></div>
+        <div class="proj-meta"><span class="yr">2026</span><a class="lnk" href="https://detection-iot-enit.streamlit.app" target="_blank" rel="noopener">Démo en ligne</a><a class="lnk" href="docs/Presentation_Big_Data.html" target="_blank" rel="noopener">Présentation</a><a class="lnk" href="docs/Rapport_Big_Data.pdf" target="_blank" rel="noopener">Rapport</a><a class="lnk" href="https://github.com/belsemj/big-data-edgeiiotset" target="_blank" rel="noopener">GitHub</a></div>
       </article>
 
       <article class="proj reveal" data-cat="sec">
@@ -466,7 +471,7 @@
         <div class="skill"><div class="top"><span class="nm">Vision (ViT, CLIP, OpenCV)</span><span class="pct">85%</span></div><div class="track"><div class="fill" data-val="85"></div></div></div>
         <div class="skill"><div class="top"><span class="nm">CNN-LSTM &amp; TCN</span><span class="pct">80%</span></div><div class="track"><div class="fill" data-val="80"></div></div></div>
         <div class="skill"><div class="top"><span class="nm">Embeddings multimodaux</span><span class="pct">80%</span></div><div class="track"><div class="fill" data-val="80"></div></div></div>
-        <div class="skill"><div class="top"><span class="nm">NLP</span><span class="pct">75%</span></div><div class="track"><div class="fill" data-val="75"></div></div></div>
+        <div class="skill"><div class="top"><span class="nm">NLP (DistilBERT, Hugging Face)</span><span class="pct">75%</span></div><div class="track"><div class="fill" data-val="75"></div></div></div>
         <div class="skill"><div class="top"><span class="nm">Détection d'objets (YOLO, U-Net)</span><span class="pct">80%</span></div><div class="track"><div class="fill" data-val="80"></div></div></div>
         <div class="skill"><div class="top"><span class="nm">Séries temporelles (statsforecast)</span><span class="pct">75%</span></div><div class="track"><div class="fill" data-val="75"></div></div></div>
       </div>
